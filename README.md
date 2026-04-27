@@ -1,18 +1,33 @@
-Dear Hiring Manager,
+# Hi, I'm Prince El 👋
 
-I am writing to express my keen interest in the Junior Software Developer position advertised on zip recruiter. Your company's reputation for innovation and excellence in the field of Digital solutions aligns perfectly with my career aspirations.
+I'm a career-changer bringing **10 years of project management experience** into software development. I thrive on structured problem-solving, cross-functional collaboration, and shipping things that work — now I'm applying those habits to code.
 
-As a project manager with 10 years of experience, I have developed a strong foundation in problem-solving, analytical thinking, and project management frameworks. I am now eager to transition into software development and leverage my skills to contribute to your team.
+Currently leveling up through the **Software Development Bootcamp at Kennesaw State University**.
 
-I am currently enrolled in a software development bootcamp at Kennesaw State University and am rapidly acquiring proficiency in Git, Bootstrap, Nodejs, Visual Studio Code, React, javaScript, SQL. I am particularly excited about the opportunity to apply my knowledge in a real-world setting and learn from experienced professionals.
+---
 
-I am confident in my ability to quickly adapt to new technologies and challenges. My passion for learning and my commitment to delivering high-quality work make me a valuable asset to your team. I am eager to discuss how my skills and experience can contribute to the success of your projects.
+## 🛠 Tech Stack
 
-Thank you for considering my application. I have attached my resume for your review and would welcome the opportunity to interview at your earliest convenience.   
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-sincerely, 
+---
 
-Prince El
+## 📌 What I Bring
+
+- **PM background** — I understand requirements, timelines, and stakeholder communication, which makes me a stronger collaborator on engineering teams.
+- **Fast learner** — Transitioning from PM to dev means I'm used to picking up new tools quickly and asking the right questions.
+- **Outcome-focused** — I care about delivering working software, not just writing code.
+
+---
+
+## 📫 Let's Connect
+
+Open to junior developer roles and collaborative projects. Feel free to reach out!
 
 
 <!---
