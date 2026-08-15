@@ -46,3 +46,4 @@
 - [x] Add privacy-conscious client error reporting suitable for production-only failures without sending reflection content.
 - [x] Add a practical iOS Safari and Android Chrome microphone-permission test checklist for release validation.
 - [x] Re-run release validation for the GitHub-ready monitored version.
+- [ ] Fix the GitHub Actions pnpm setup failure and confirm the release-validation workflow passes on main.
