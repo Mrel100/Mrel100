@@ -1,0 +1,1 @@
+ALTER TABLE `wellness_profiles` ADD `situationIntensity` int;

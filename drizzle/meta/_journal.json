@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1786760824317,
+      "tag": "0000_romantic_prima",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1786761157093,
+      "tag": "0001_bitter_marauders",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1786762619002,
+      "tag": "0002_faithful_namorita",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1786763052546,
+      "tag": "0003_flaky_phil_sheldon",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1786765790081,
+      "tag": "0004_dry_quicksilver",
+      "breakpoints": true
+    }
+  ]
+}

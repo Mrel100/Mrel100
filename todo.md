@@ -1,0 +1,48 @@
+# Project TODO
+
+- [x] Establish a safety-first Prince of Peace guidance framework with crisis-response escalation and clear non-clinical boundaries.
+- [x] Add private authenticated session and message data models with user-level access controls.
+- [x] Implement streaming Prince of Peace guidance that acknowledges pain, supports decompression, invites self-awareness, prevents conflict, and closes with a numbered action plan and affirmation.
+- [x] Build the private session-history experience, including access to prior conversations and progress signals.
+- [x] Create a responsive retro-futuristic system-failure visual system with scanlines, neon chromatic edge treatment, technical artifacts, and accessible contrast.
+- [x] Create the guided chat interface with intake, streamed response state, safety notice, and new-session controls.
+- [x] Add private session progress indicators and loading/error states for opening saved conversations.
+- [x] Raise low-contrast interface text and complete a responsive accessibility pass without losing the system-failure aesthetic.
+- [x] Add automated tests for crisis detection, private data boundaries, and structured response contracts.
+- [x] Validate desktop and mobile layouts, application type checks, and user-facing error states.
+- [x] Save a verified project version and provide the completed application for review.
+- [x] Add router-level tests for protected private-session access and the required Prince of Peace response structure.
+- [x] Exercise and document unauthorized, saved-session-load, and interrupted-stream error handling.
+- [x] Create the final verified project checkpoint and deliver the review-ready application.
+- [x] Rebrand the MVP as Peace With Prince and integrate the supplied Steady Ground Foundation identity across the public and authenticated experience.
+- [x] Replace the current response structure with the P.E.A.C.E. Method, including mode-aware guidance, balanced perspectives, response options, sample language, and action plans.
+- [x] Add a safety-and-consent onboarding flow with guidance preferences, intensity check, response tone, and spiritual-principles opt-in.
+- [x] Add private daily check-ins, reflection journaling, saved action plans, and a progress dashboard using account-scoped data.
+- [x] Add conversation modes for decompression, conflict resolution, talk-down support, preparation, perspective, action planning, check-ins, self-mastery, mediation preparation, and listening-first sessions.
+- [x] Add clear privacy controls, account-level data deletion, and minimum-data wellness disclosures without unsupported confidentiality or compliance claims.
+- [x] Build a role-gated administrative foundation for Steady Ground content, programs, resources, and anonymized engagement trends.
+- [x] Refresh the design into a premium, calming, masculine mobile-first system using midnight, cream, sage, bronze, and Steady Ground branding.
+- [x] Add and persist a 1–10 onboarding intensity check that informs the user’s initial wellness context.
+- [x] Expand privacy controls with a plain-language minimum-data disclosure and clear wellness-data versus sign-in-account deletion scope.
+- [x] Use the saved onboarding intensity to tailor the first dashboard guidance and the P.E.A.C.E. response context.
+- [x] Verify authenticated onboarding and private wellness screens across mobile and desktop layouts, then document the results.
+- [x] Add and verify the Steady Ground admin success path alongside the existing non-admin access guard.
+- [x] Add deterministic authenticated-workspace evidence and recapture the protected responsive flow review.
+- [x] Make the development-only authenticated preview independent of browser sign-in, preserve production access controls, and capture explicit proof of the protected branch.
+- [x] Expand tests and responsive verification for the new P.E.A.C.E. guidance, private wellness records, onboarding, and administrative access.
+- [x] Fix the first-time wellness-profile query so an empty account enters onboarding without a client API error.
+- [x] Replace the unreliable mobile voice-input flow with an explicit capability check and non-disruptive fallback.
+- [x] Re-test and visually verify first-time onboarding, message submission, and voice-input fallback on mobile.
+- [x] Add CI-ready release scripts for type checking, automated tests, and a production build.
+- [x] Validate critical first-time, authenticated, crisis, privacy deletion, resource administration, and degraded voice-input instances before release.
+- [x] Add deterministic mobile QA coverage for message submission and voice-input fallback states without relying on device microphone hardware.
+- [x] Add and document deterministic end-to-end coverage for onboarding, crisis interruption, wellness-data deletion, and administrator resource publication.
+- [x] Add deterministic development-only UI success states for wellness-data deletion and administrator resource publication, then capture and document them.
+- [x] Add a soothing, accessible animated response indicator to the guided chat while Prince of Peace guidance is streaming.
+- [x] Verify the loading indicator’s desktop, mobile, and reduced-motion behavior.
+- [x] Keep the soothing composing indicator visible throughout the full assistant streaming phase, including after the first response token.
+- [x] Add deterministic reduced-motion preview evidence for the composing indicator and document the result.
+- [ ] Export the current Peace With Prince checkpoint and CI workflow to the selected GitHub repository.
+- [x] Add privacy-conscious client error reporting suitable for production-only failures without sending reflection content.
+- [x] Add a practical iOS Safari and Android Chrome microphone-permission test checklist for release validation.
+- [x] Re-run release validation for the GitHub-ready monitored version.
